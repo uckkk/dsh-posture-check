@@ -1,0 +1,3 @@
+- insert:
+    - id: posture-check
+      name: 'dsh-posture-check'
